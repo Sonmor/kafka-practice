@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/KafkaDemo.ConsumerCLI/KafkaDemo.ConsumerCLI.csproj" />
+    <Project Path="src/KafkaDemo.ProducerCLI/KafkaDemo.ProducerCLI.csproj" />
+  </Folder>
+</Solution>
